@@ -1,0 +1,19 @@
+{
+  "name": "QolPlugin",
+  "author": "Qol",
+  "version": "2.6.33",
+  "minVersion": "1.131.0",
+  "supportedVersion": "1.131.0",
+  "basePackage": "eu.darkbot.qolplugin",
+  "features": [
+    "eu.darkbot.qolplugin.behaviors.LastConfigSaver.LastConfigSaver",
+    "eu.darkbot.qolplugin.behaviors.BotsSynchronizer.BotSyncManager",
+    "eu.darkbot.qolplugin.behaviors.WindowCloser.WindowCloser",
+    "eu.darkbot.qolplugin.behaviors.WindowLayoutSaver.WindowLayoutSaver",
+    "eu.darkbot.qolplugin.behaviors.RefreshTriggerController.RefreshTriggerController",
+    "eu.darkbot.qolplugin.behaviors.PluginConfigManager.PluginConfigManager",
+    "eu.darkbot.qolplugin.behaviors.MarketHelper.MarketHelper"
+  ],
+  "download": "https://raw.githubusercontent.com/bxchkov/qolplugin/main/qolplugin.jar",
+  "update": "https://raw.githubusercontent.com/bxchkov/qolplugin/main/plugin.json"
+}
